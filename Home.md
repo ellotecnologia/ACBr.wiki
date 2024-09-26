@@ -2,4 +2,4 @@
 
 ## Pacotes
 
-- [ACBrPIXCD](pacotes/acbpixcd) - Pix e Carteiras Digitais
+- [ACBrPIXCD](acbrpixcd) - Pix e Carteiras Digitais

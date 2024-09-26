@@ -2,10 +2,12 @@
 
 ```mermaid
 classDiagram
-  TACBrPixCD --> TACBrPSP
+  TACBrPixCD ..> TACBrPSP
   TACBrPSP <|-- TACBrPSPCertificate
-  TACBrComponent <|-- TACBrPSP
   TACBrPSPCertificate <|-- TACBrPSPSicredi
   TACBrPSPCertificate <|-- TACBrPSPSicoob
   TACBrPSPCertificate <|-- TACBrPSPSantander
+  TACBrPSPCertificate <|-- TACBrPSPItau
+  TACBrPSPCertificate <|-- TACBrPSPInter
+  TACBrPSPCertificate <|-- TACBrPSPPagSeguro
 ```
